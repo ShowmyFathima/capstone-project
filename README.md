@@ -1,7 +1,7 @@
 # Capstone Project
 
 ## Description
-This is my final year capstone project.
+This is my ful stack class activity capstone project.
 
 ## Features
 - Responsive design
